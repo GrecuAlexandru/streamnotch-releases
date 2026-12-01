@@ -4,15 +4,24 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>StreamNotch</title>
         <item>
-            <title>1.0.1</title>
-            <pubDate>Tue, 01 Dec 2026 12:01:13 +0200</pubDate>
-            <sparkle:version>104</sparkle:version>
-            <sparkle:shortVersionString>1.0.1</sparkle:shortVersionString>
+            <title>1.0.2</title>
+            <pubDate>Tue, 01 Dec 2026 17:13:33 +0200</pubDate>
+            <sparkle:fullReleaseNotesLink>https://streamnotch.com/changelog</sparkle:fullReleaseNotesLink>
+            <sparkle:version>105</sparkle:version>
+            <sparkle:shortVersionString>1.0.2</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/GrecuAlexandru/streamnotch-releases/releases/download/v1.0.1/StreamNotch.dmg" length="21135043" type="application/octet-stream" sparkle:edSignature="pTBlTky0AhFGuoUEW1AycadkdlMuLNbSIJYyzpg+9pqJ3vL6ktsFUHjevvANMa7z05cnDraqV80Y5CCLzGoCCQ=="></enclosure>
+            <description sparkle:format="markdown"><![CDATA[
+- The Takes window is laid out in clear sections: your setup and its last rehearsal check, the saved file with its tracks and duration, and your marks.
+- Save current setup shows what it will remember in one place, with the expected number of audio tracks on its own row.
+- Setup changes, track-count mismatches and errors stand out in an orange box. Retake marks show their length.
+- Audio tracks show readable codec names such as AAC and Opus.
+- Update notices now list what changed.
+
+]]></description>
+            <enclosure url="https://github.com/GrecuAlexandru/streamnotch-releases/releases/download/v1.0.2/StreamNotch.dmg" length="21073103" type="application/octet-stream" sparkle:edSignature="iQ4B9IVbV3HFB55JgwJrDGSNNhL8m7OQffJOIxSpxMQYRnYriciausdagBpfYC32GsJlIsap9UeRxlKGfrfSBw=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: yLwbQwlfJRVoNn0PwVxgdlEhyLhgwzk+PQ+Iry9U6n33XnV/hCZ8PlGG9NVJM2cXUCuZhlZMI6oKl6npNdXbBw==
-length: 1062
+edSignature: btRuq4cFKgvlWrmqXUg2imqREu5z2oX7voq59uFtUYwtcWchGPf+m+6Y4elcmic1xeOpQhq7xRGX+ystgI6ZAA==
+length: 1735
 -->
