@@ -4,15 +4,15 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>StreamNotch</title>
         <item>
-            <title>1.0</title>
-            <pubDate>Tue, 01 Dec 2026 11:39:18 +0200</pubDate>
-            <sparkle:version>102</sparkle:version>
-            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+            <title>1.0.1</title>
+            <pubDate>Tue, 01 Dec 2026 12:01:13 +0200</pubDate>
+            <sparkle:version>104</sparkle:version>
+            <sparkle:shortVersionString>1.0.1</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/GrecuAlexandru/streamnotch-releases/releases/download/v1.0/StreamNotch.dmg" length="21133409" type="application/octet-stream" sparkle:edSignature="gRRo9VDMyg8nZK6g0/UTkZbVbh77i5YcIDs35Z//toE3f8qPT31aOYuIKH6i7ra+MoHj3+pHi9y5fi9fOw6dAQ=="></enclosure>
+            <enclosure url="https://github.com/GrecuAlexandru/streamnotch-releases/releases/download/v1.0.1/StreamNotch.dmg" length="21135043" type="application/octet-stream" sparkle:edSignature="pTBlTky0AhFGuoUEW1AycadkdlMuLNbSIJYyzpg+9pqJ3vL6ktsFUHjevvANMa7z05cnDraqV80Y5CCLzGoCCQ=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: XlwUMzCssUJguBKCZstM/wAiYZnHo6EmzyNjVd5ND2Lhtn63YmW9oK2SP79DOttBqMY3WjBcQYdfFUcH5Oh7BA==
-length: 1056
+edSignature: yLwbQwlfJRVoNn0PwVxgdlEhyLhgwzk+PQ+Iry9U6n33XnV/hCZ8PlGG9NVJM2cXUCuZhlZMI6oKl6npNdXbBw==
+length: 1062
 -->
